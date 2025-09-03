@@ -1,2 +1,3 @@
-# eticaei.a
-Trata-se de uma pesquisa realizada para a instituição de ensino CEUNSP voltada a ética e utilização da I.A em veículos autônomos.
+# Ética e a Inteligência Artificial - Como funcionam em veículos autônomos?
+
+Confira nosso projeto sobre > https://drive.google.com/file/d/1vqB9wedYKDTItRqGJeZz7wecUtPhMmLX/view?usp=sharing
